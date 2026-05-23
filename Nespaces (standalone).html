@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nespaces — Architecture & spatial design, Lagos</title>
+
+<!-- ext-resource-dependency tags: Unsplash images referenced in JS code (data.jsx).
+     IMG(id, w) looks up window.__resources[`img_${id}_${w}`] at runtime. -->
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2200&q=80" data-resource-id="img_1600585154340-be6161a56a0c_2200" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600596542815-ffad4c1539a9_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600585154340-be6161a56a0c_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600607687939-ce8a6c25118c_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600210492486-724fe5c67fb0_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1564013799919-ab600027ffc6_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1497366754035-f200968a6e72_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600573472556-e636c2acda88_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600566753190-17f0baa2a6c3_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600210491892-03d54c0aaf87_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1400&q=80" data-resource-id="img_1600573472550-8090b5e0745e_1400" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" data-resource-id="img_1507003211169-0a1dd7228f2d_800" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80" data-resource-id="img_1573497019940-1c28c88b4f3e_800" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=80" data-resource-id="img_1492562080023-ab3db95bfbce_800" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" data-resource-id="img_1600585154340-be6161a56a0c_1200" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80" data-resource-id="img_1600596542815-ffad4c1539a9_1000" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80" data-resource-id="img_1600210492486-724fe5c67fb0_1000" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80" data-resource-id="img_1497366754035-f200968a6e72_1000" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" data-resource-id="img_1600607687939-ce8a6c25118c_1000" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=1000&q=80" data-resource-id="img_1600573472556-e636c2acda88_1000" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=80" data-resource-id="img_1494790108377-be9c29b29330_240" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1600573472556-e636c2acda88?auto=format&fit=crop&w=2200&q=80" data-resource-id="img_1600573472556-e636c2acda88_2200" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=80" data-resource-id="img_1497366754035-f200968a6e72_2200" />
+<link rel="stylesheet" href="ds/colors_and_type.css" />
+<link rel="stylesheet" href="styles.css" />
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="image-slot.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail" data-bg-color="#f7f7f4">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#f7f7f4"/>
+    <!-- abstract architectural silhouette: stacked rectangles + accent block -->
+    <g transform="translate(360 220)">
+      <rect x="0" y="160" width="480" height="200" fill="#26251e"/>
+      <rect x="60" y="80" width="320" height="80" fill="#26251e"/>
+      <rect x="140" y="0" width="180" height="80" fill="#26251e"/>
+      <rect x="420" y="120" width="60" height="60" fill="#f54e00"/>
+    </g>
+    <text x="600" y="640" text-anchor="middle"
+          font-family="ui-sans-serif, system-ui, sans-serif"
+          font-size="56" font-weight="400" letter-spacing="-1.5"
+          fill="#26251e">Ne<tspan font-style="italic">spaces</tspan></text>
+    <text x="600" y="690" text-anchor="middle"
+          font-family="ui-monospace, monospace" font-size="13"
+          letter-spacing="2" fill="#807d72">LAGOS · ARCHITECTURE</text>
+  </svg>
+</template>
+<div id="ns-cursor"></div>
+<div id="root"></div>
+
+<script type="text/babel" src="data.jsx"></script>
+<script type="text/babel" src="shared.jsx"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="home.jsx"></script>
+<script type="text/babel" src="about.jsx"></script>
+<script type="text/babel" src="services.jsx"></script>
+<script type="text/babel" src="projects.jsx"></script>
+<script type="text/babel" src="stories.jsx"></script>
+<script type="text/babel" src="contact.jsx"></script>
+<script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
